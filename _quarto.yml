@@ -1,0 +1,39 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "secpRod Experimental"
+  navbar:
+    left:
+      - text: "Home"
+        file: index.qmd
+      - text: "Describing a unified model"
+        file: unified-model.qmd
+      - text: "Simulating populations"
+        file: simulating-populations.qmd
+      - text: "Inefficient sampling"
+        file: inefficient-sampling.qmd
+      - text: "Size binning"
+        file: size-binning.qmd
+      - text: "Poor detection"
+        file: poor-detection.qmd
+      - text: "Uncertainty propagation"
+        file: uncertainty-propagation.qmd
+      - text: "Multiple cohorts"
+        file: multiple-cohorts.qmd
+      - text: "A unified model of secondary production"
+        file: unified-model-applied.qmd
+    right:
+      - icon: github
+        href: https://jimjunker1.github.io/secpRodExperimental/
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: styles.css
+
+editor: source
+
