@@ -11,24 +11,24 @@ knitr::opts_chunk$set(
 )
 ```
 
-# NEON-invert-max-size
+# secpRod Experimental
 
 <!-- badges: start -->
 
 <!-- badges: end -->
 
-The goal of `NEON-invert-max-size` is to build a workflow to estimate the maximum body size of macroinvertebrate taxa from stream sites in the National Ecological Observatory Network (NEON).
+The purpose of `secpRod Experimental` is to test experimental methods for the estimation of secondary production of populations. In this repository, we address a number of outstanding issues with the current methods most commonly used, such as:
 
-To do so, we use multiple methods:
+- inefficient sampling of small body sizes where densities are greatest
 
-1)  Extreme Value Theory (EVT)
+- poor detection of larger organisms that leave the system (emerge)
 
-2)  Exact Finite Sampling (EFS)
+- not accounting for binning of size classes in the estimation processes
 
-3)  General mass-mortality scaling from a McKendrick-von Foerster transport model
+- improper propagation of uncertainty within and across sampling dates
 
-These data are used to explore size-temperature scaling relationships across taxonomic groups and test predictions from macroecological theory on the drivers of body size variation (i.e. Bergmann's Rule).
+- difficulty determining and detecting multiple cohort dynamics
 
-The associated Quarto website is sourced from `docs/`. The Quarto website is configured in the `_quarto.yml` file with the `output-dir: docs` command.
+We will develop and test methods to address each of these issues using a diverse set of simulated data sets to confirm their behavior in simplified populations and realistic sampling procedures. The ultimate goal of this work is to develop a unified approach to estimating secondary production of populations within Bayesian frameworks that can handle these diverse sources of uncertainty and appropriate incorporate them into final estimates.
 
-The layout of the website is also set in the `quarto.yml` document. Website structure and additional pages can be added by modifying this file.
+
