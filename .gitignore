@@ -53,3 +53,6 @@ ignore/
 
 /.quarto/
 **/*.quarto_ipynb
+
+NUL
+
