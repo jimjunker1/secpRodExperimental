@@ -5,8 +5,8 @@ set.seed(1312)
 
 # Units: mass mg dry weight, time days, density individuals / m^2.
 N0 <- 1500              # density at day 0, individuals / m^2
-m0_median <- 0.010      # initial median individual mass, mg
-m0_sdlog <- 0.20        # initial spread in log mass (not growth-rate variation)
+m0_median <- 0.001      # initial median individual mass, mg
+m0_sdlog <- 0.02        # initial spread in log mass (not growth-rate variation)
 r <- 0.010              # constant relative growth, day^-1
 mu <- 0.005             # constant mortality/loss hazard, day^-1
 area_m2 <- 0.10         # area sampled in each independent spatial sample

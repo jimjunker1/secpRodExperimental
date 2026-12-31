@@ -8,6 +8,24 @@ Here we develop an approach for a unified model of secondary production from pop
 Describing this distribution depends on two factors: 1) the loss of individuals with size range, $u(m)$, and 2) the residence time of an individual within a size, or more simply the growth of individuals with size, $g(m)$. This dynamic, between growth and mortality, can be modeled with the transport equation formulated by McKendrick (1928) and von Foerster (1936), often named the McKendrick-von Foerster equation (MvF), which describes the growth and mortality with mass and time as a partial differential equation as: 
 
 $$ \frac{\partial N(m)}{\partial t} + \frac{\partial [g(m) N(m)]}{\partial m} = -\mu(m)n(m)$$
-which describes the changes in density ($\frac{\partial N(m)}{\partial t}$) and the movement of individuals as they grow ($\frac{\partial [g(m) N(m)]}{\partial m}$), and we can balance this through the dynamics of mortality ($-u(m)n(m)$). The input/arrival of new individuals enter the population through some recruitment function, $g(m_0)n(m_0) = R(t)$. At its base, most methods of secondary production contain this base information--changes in growth and changes in mass over time. However, the main distinctions between cohort and non-cohort methods are 
+which describes the changes in density ($\frac{\partial N(m)}{\partial t}$) and the movement of individuals as they grow ($\frac{\partial [g(m) N(m)]}{\partial m}$), and we can balance this through the dynamics of mortality ($-u(m)n(m)$). The input/arrival of new individuals enter the population through some recruitment function, $g(m_0)n(m_0) = R(t)$. At its base, most methods of secondary production contain this base information--changes in growth and changes in mass over time. However, the main distinctions between cohort and non-cohort methods are the dynamics about recruitment and how many cohorts contribute to production throughout the study period. 
+
+So ultimately we can use similar approaches to extract information about growth and mortality of a population. For distinguishable cohorts, we can get absolute functions of growth and mortality with mass from the repeated sampling times--something current methods already do. Further, with some assumptions we should be able to also estimate some of the dynamics of recruitment from the cohort size spectra--something we currently do not do. It is with recruitment, that we may be able to extend non-cohort methods further. Currently, non-cohort methods such as the size-frequency method use the mean size distribution across the study period to approximate the stationary size distribution of the population. The same initial calculations are made to characterize growth and mortality, however, because this is aggregated information across the entire study period there is no easy way to extract the time component, so the growth and mortality are not rates. We use some assumptions about stationarity of the size distribution and timescales of production (i.e., cohort production intervals) to estimate the production of an average cohort and scale this up to the population. However, when we do this we throw out, or aggregate away, the temporal information that likely contains information on the temporal dynamics of growth, mortality, and importantly recruitment, that is necessary to create a stationary size distribution.
+
+We should use this information more!
+
+## Information in a stationary size distribution
+
+The average size--abundance information approximates the stationary size distribution of a population with continuous(-ish) recruitment. There is no time component but we can describe the population based on size with MvF formulation as: 
+
+$$\frac{d[\overline{g}(m)\overline{n}(m)]}{dm} = -\overline{\mu}(m)\overline{n}(m)$$
+We can then rearrange this to relate the average growth and mortality to eachout as: 
+
+$$\frac{\overline{\mu}(m)}{\overline{g}(m)} = -\frac{d\  log\ \overline{n}(m)}{dm} - \frac{d\ log\  \overline{g}(m)}{dm}$$
+
+From here, we can specify that density with mass follows a power law as: $\overline{n}(m)=Cm^\lambda$, where the average density with mass, $\overline{n}(m)$, declines with mass at some rate, $\lambda$, with a constant, $C$, as a scalar for total population density. We can then assume some growth function, $\overline{g}(m) = am^b$, that describes the average growth of individuals with mass, in this case a an exponential growth function is defensible [@maino2015]. Then we can calculate mortality as: $\overline{\mu}(m) = -a(\lambda + b)m^{b-1}$, under the constraint that $\lambda + b \leq 0$ so the mortality rate is non-negative. Or equivalently,
+
+$$\frac{\overline{\mu}(m)}{\overline{\gamma}(m)} = -(\lambda + b)$$
+where, $\overline{\gamma}(m) = am^{b-1}$ as mass-specific growth. Here the "slope" of the size spectra constrains the ratio of mortality and growth, but not their absolute magnitudes. This provides a useful constraint on connecting the stationary size distribution to temporal changes in the size distribution. 
 
 
