@@ -1,0 +1,16 @@
+[
+  {
+    "objectID": "unified-model.html",
+    "href": "unified-model.html",
+    "title": "unified-model",
+    "section": "",
+    "text": "Here we develop an approach for a unified model of secondary production from population size structure data taken over time. This unified model recognizes there are only two observation regimes for these types of data: 1) coherent cohorts and 2) indistinguishable or overlapping cohorts. Yet, each of these situations are rooted in similar data–the size–abundance distribution. The size–abundance distribution is the number of individuals observed across size, \\(m\\), from the initial size, \\(m_0\\), to the asymptotic size, \\(m_{\\infty}\\), whether this be for a cohort through time, or for the average size distribution across multiple cohorts.\nDescribing this distribution depends on two factors: 1) the loss of individuals with size range, \\(u(m)\\), and 2) the residence time of an individual within a size, or more simply the growth of individuals with size, \\(g(m)\\). This dynamic, between growth and mortality, can be modeled with the transport equation formulated by McKendrick (1928) and von Foerster (1936), often named the McKendrick-von Foerster equation (MvF), which describes the growth and mortality with mass and time as a partial differential equation as:\n\\[ \\frac{\\partial N(m)}{\\partial t} + \\frac{\\partial [g(m) N(m)]}{\\partial m} = -\\mu(m)n(m)\\] which describes the changes in density (\\(\\frac{\\partial N(m)}{\\partial t}\\)) and the movement of individuals as they grow (\\(\\frac{\\partial [g(m) N(m)]}{\\partial m}\\)), and we can balance this through the dynamics of mortality (\\(-u(m)n(m)\\)). The input/arrival of new individuals enter the population through some recruitment function, \\(g(m_0)n(m_0) = R(t)\\). At its base, most methods of secondary production contain this base information–changes in growth and changes in mass over time. However, the main distinctions between cohort and non-cohort methods are"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "secpRod Experimental",
+    "section": "",
+    "text": "The purpose of secpRod Experimental is to test experimental methods for the estimation of secondary production of populations. In this repository, we address a number of outstanding issues with the current methods most commonly used, such as:\n\ninefficient sampling of small body sizes where densities are greatest\npoor detection of larger organisms that leave the system (emerge)\nnot accounting for binning of size classes in the estimation processes\nimproper propagation of uncertainty within and across sampling dates\ndifficulty determining and detecting multiple cohort dynamics\n\nWe will develop and test methods to address each of these issues using a diverse set of simulated data sets to confirm their behavior in simplified populations and realistic sampling procedures. The ultimate goal of this work is to develop a unified approach to estimating secondary production of populations within Bayesian frameworks that can handle these diverse sources of uncertainty and appropriate incorporate them into final estimates."
+  }
+]
