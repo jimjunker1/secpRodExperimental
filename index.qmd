@@ -1,6 +1,5 @@
 ---
 title: "secpRod Experimental"
-image: profile.jpg
 about:
   template: jolla
 ---
